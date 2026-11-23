@@ -225,6 +225,14 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
+  "G:Nanum Brush Script": {
+   "name": "나눔손글씨 붓",
+   "url": "https://fonts.gstatic.com/s/nanumbrushscript/v26/wXK2E2wfpokopxzthSqPbcR5_gVaxazyjg.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ·–—→←↑↓≤≥βαΔ「」『』〈〉《》…",
+   "hangul": 11172,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
   "G:Hahmlet": {
    "name": "함렛",
    "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngXUXpCQ3nKpIo0TfPyfCdXfaeU4RhKONjo.ttf",
@@ -233,11 +241,11 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Nanum Brush Script": {
-   "name": "나눔손글씨 붓",
-   "url": "https://fonts.gstatic.com/s/nanumbrushscript/v26/wXK2E2wfpokopxzthSqPbcR5_gVaxazyjg.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ·–—→←↑↓≤≥βαΔ「」『』〈〉《》…",
-   "hangul": 11172,
+  "G:Song Myung": {
+   "name": "송명",
+   "url": "https://fonts.gstatic.com/s/songmyung/v23/1cX2aUDWAJH5-EIC7DIhr1E.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》",
+   "hangul": 2350,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
@@ -273,22 +281,6 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Song Myung": {
-   "name": "송명",
-   "url": "https://fonts.gstatic.com/s/songmyung/v23/1cX2aUDWAJH5-EIC7DIhr1E.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》",
-   "hangul": 2350,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
-  "G:Single Day": {
-   "name": "싱글데이",
-   "url": "https://fonts.gstatic.com/s/singleday/v20/LYjHdGDjlEgoAcF95EI5jVo.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓㎡℃±×÷≤≥βαΔ「」『』〈〉《》",
-   "hangul": 11172,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
   "G:Gamja Flower": {
    "name": "감자꽃",
    "url": "https://fonts.gstatic.com/s/gamjaflower/v26/6NUR8FiKJg-Pa0rM6uN40Z4kyQ.ttf",
@@ -305,14 +297,6 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Dokdo": {
-   "name": "독도",
-   "url": "https://fonts.gstatic.com/s/dokdo/v23/esDf315XNuCBLxLo.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩–—→←↑↓㎡℃±×÷≤≥βαΔ「」『』〈〉《》",
-   "hangul": 2350,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
   "G:East Sea Dokdo": {
    "name": "동해독도",
    "url": "https://fonts.gstatic.com/s/eastseadokdo/v26/xfuo0Wn2V2_KanASqXSZp22m05_a.ttf",
@@ -321,10 +305,34 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
+  "G:Dokdo": {
+   "name": "독도",
+   "url": "https://fonts.gstatic.com/s/dokdo/v23/esDf315XNuCBLxLo.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩–—→←↑↓㎡℃±×÷≤≥βαΔ「」『』〈〉《》",
+   "hangul": 2350,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
+  "G:Single Day": {
+   "name": "싱글데이",
+   "url": "https://fonts.gstatic.com/s/singleday/v20/LYjHdGDjlEgoAcF95EI5jVo.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓㎡℃±×÷≤≥βαΔ「」『』〈〉《》",
+   "hangul": 11172,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
   "G:Gugi": {
    "name": "구기",
    "url": "https://fonts.gstatic.com/s/gugi/v21/A2BVn5dXywshVA4.ttf",
    "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓₩㎡℃±×÷≤≥βαΔ「」『』〈〉《》“”‘’…",
+   "hangul": 2350,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
+  "G:Cute Font": {
+   "name": "귀여운폰트",
+   "url": "https://fonts.gstatic.com/s/cutefont/v28/Noaw6Uny2oWPbSHMrY6vmA.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩–—→←↑↓㎡℃≤≥βαΔ",
    "hangul": 2350,
    "outline": "TrueType",
    "embeddable": "편집 가능"
@@ -337,14 +345,6 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Poor Story": {
-   "name": "서툰이야기",
-   "url": "https://fonts.gstatic.com/s/poorstory/v24/jizfREFUsnUct9P6cDfd4Ok.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※–—→←↑↓㎡℃≤≥βαΔ「」『』〈〉《》",
-   "hangul": 11172,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
   "G:Yeon Sung": {
    "name": "연성",
    "url": "https://fonts.gstatic.com/s/yeonsung/v22/QldMNTpbohAGtsJvUn6xSQ.ttf",
@@ -353,11 +353,11 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Cute Font": {
-   "name": "귀여운폰트",
-   "url": "https://fonts.gstatic.com/s/cutefont/v28/Noaw6Uny2oWPbSHMrY6vmA.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩–—→←↑↓㎡℃≤≥βαΔ",
-   "hangul": 2350,
+  "G:Poor Story": {
+   "name": "서툰이야기",
+   "url": "https://fonts.gstatic.com/s/poorstory/v24/jizfREFUsnUct9P6cDfd4Ok.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※–—→←↑↓㎡℃≤≥βαΔ「」『』〈〉《》",
+   "hangul": 11172,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
