@@ -1869,6 +1869,71 @@
       "ofl": false
     },
     {
+      "id": 23704,
+      "slug": "KingSejongAward2026Seoyeon",
+      "sections": [
+        "new"
+      ],
+      "instant": true,
+      "isNew": true,
+      "name": "세종대왕상 2026 서연",
+      "nameEn": "KingSejongAward2026Seoyeon",
+      "sandollUrl": "https://www.sandollcloud.com/free-font/23704/KingSejongAward2026Seoyeon",
+      "tags": [
+        "임베딩",
+        "로고•CI"
+      ],
+      "moods": [],
+      "weights": "1종",
+      "year": "2026",
+      "category": "손글씨",
+      "format": "OTF / TTF",
+      "fileName": "세종대왕상 2026 서연 / KingSejongAward2026Seoyeon",
+      "languages": "영어,한국어",
+      "maker": "산돌문화재단, 산돌그룹 윤디자인",
+      "copyright": "(사)세종대왕기념사업회, (재)산돌문화재단",
+      "spec": "한글 2,780자 / 라틴 94자",
+      "licenseSummary": [
+        {
+          "category": "인쇄출판",
+          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "웹사이트",
+          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "포장지",
+          "scope": "판매용 상품의 패키지",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "영상",
+          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "임베딩",
+          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "BI/CI",
+          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "OFL",
+          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
+          "allowed": "비해당"
+        }
+      ],
+      "makerUrl": "https://www.xn--ob0but22ae12auiq.org/%EC%84%B8%EC%A2%85%EB%8C%80%EC%99%95%EC%83%81%EA%B8%80%EA%BC%B4%EB%B0%B0%ED%8F%AC",
+      "ofl": false
+    },
+    {
       "id": 23552,
       "slug": "K110-Alien-Sans",
       "sections": [
@@ -3234,71 +3299,6 @@
       "ofl": false
     },
     {
-      "id": 22705,
-      "slug": "KnpsOdaesan",
-      "sections": [
-        "new"
-      ],
-      "instant": true,
-      "isNew": false,
-      "name": "KNPS오대산체",
-      "nameEn": "KnpsOdaesan",
-      "sandollUrl": "https://www.sandollcloud.com/free-font/22705/KnpsOdaesan",
-      "tags": [
-        "임베딩",
-        "로고•CI"
-      ],
-      "moods": [],
-      "weights": "1종",
-      "year": "2025",
-      "category": "손글씨",
-      "format": "OTF",
-      "fileName": "KNPS오대산체 / KnpsOdaesan",
-      "languages": "영어,한국어",
-      "maker": "국립공원공단",
-      "copyright": "국립공원공단",
-      "licenseText": "이용자가 가지는 권리\n1. 온·오프라인 상에 공유 및 이용 : 온·오프라인을 통하여 공유 및 이용 가능\n2. 저작물 변경 : 2차적 저작물로 변경하여 이용 가능\n3. 이 저작물은 영리 목적으로 이용할 수 있습니다.\n저작물 사용 조건 - 출처 표시 : 저작물의 출처를 표시하셔야 합니다.\n※ 공공기관이 후원한다거나 공공기관과 특수한 관계에 있는 것처럼 제 3자가 오인하게 하는 표시를 해서는 안됩니다.\n알아야 할 사항\nI. 이용조건의 표시 및 변경\n1. 이용자가 공공누리 저작물 활용시 출처표시를 꼭 해주셔야 합니다.\n2. 공공누리 저작물의 이용조건은 변경될 수 있습니다. 다만 이용자가 이용조건 변경전 사용하셨다면 해당저작물 한해 용도변경 없이 계속 이용할 수 있습니다.\nII. 이용조건의 위반\n1. 이용자가 공공누리 이용조건을 위반할 경우 그 즉시 이용허락이 종료됩니다.\n2. 이용자가 이용조건 위반 후 지속적으로 공공저작물을 이용할 경우 저작권 침해가 성립되므로 형사상, 민사상 책임을 부담 하실 수 있습니다.",
-      "licenseSummary": [
-        {
-          "category": "인쇄출판",
-          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "웹사이트",
-          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "포장지",
-          "scope": "판매용 상품의 패키지",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "영상",
-          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "임베딩",
-          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "BI/CI",
-          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "OFL",
-          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
-          "allowed": "비해당"
-        }
-      ],
-      "makerUrl": "https://www.tlabfont.com/products/goodsView/id/3/no/140/language/kr/page/1",
-      "ofl": false
-    },
-    {
       "id": 16934,
       "slug": "Gowun-Dodum",
       "sections": [
@@ -4306,5 +4306,5 @@
       "ofl": true
     }
   ],
-  "updatedAt": "2026-11-18T13:00:07+09:00"
+  "updatedAt": "2026-11-30T17:39:05+09:00"
 }
