@@ -233,6 +233,14 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
+  "G:Sunflower": {
+   "name": "해바라기",
+   "url": "https://fonts.gstatic.com/s/sunflower/v19/RWmPoKeF8fUjqIj7Vc-0sMbiqQ.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》…",
+   "hangul": 2350,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
   "G:Hahmlet": {
    "name": "함렛",
    "url": "https://fonts.gstatic.com/s/hahmlet/v21/BngXUXpCQ3nKpIo0TfPyfCdXfaeU4RhKONjo.ttf",
@@ -249,14 +257,6 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Sunflower": {
-   "name": "해바라기",
-   "url": "https://fonts.gstatic.com/s/sunflower/v19/RWmPoKeF8fUjqIj7Vc-0sMbiqQ.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》…",
-   "hangul": 2350,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
   "G:Hi Melody": {
    "name": "하이멜로디",
    "url": "https://fonts.gstatic.com/s/himelody/v19/46ktlbP8Vnz0pJcqCTbEfw.ttf",
@@ -270,6 +270,14 @@
    "url": "https://fonts.gstatic.com/s/songmyung/v23/1cX2aUDWAJH5-EIC7DIhr1E.ttf",
    "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》",
    "hangul": 2350,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
+  "G:Poor Story": {
+   "name": "서툰이야기",
+   "url": "https://fonts.gstatic.com/s/poorstory/v24/jizfREFUsnUct9P6cDfd4Ok.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※–—→←↑↓㎡℃≤≥βαΔ「」『』〈〉《》",
+   "hangul": 11172,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
@@ -294,6 +302,14 @@
    "url": "https://fonts.gstatic.com/s/gasoekone/v4/EJRTQgQ_UMUKvDgnlX80zro.ttf",
    "missing": "□■○●◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩→←↑↓㎡℃βαΔ",
    "hangul": 2780,
+   "outline": "TrueType",
+   "embeddable": "편집 가능"
+  },
+  "G:Gugi": {
+   "name": "구기",
+   "url": "https://fonts.gstatic.com/s/gugi/v21/A2BVn5dXywshVA4.ttf",
+   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓₩㎡℃±×÷≤≥βαΔ「」『』〈〉《》“”‘’…",
+   "hangul": 2350,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
@@ -329,19 +345,11 @@
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
-  "G:Gugi": {
-   "name": "구기",
-   "url": "https://fonts.gstatic.com/s/gugi/v21/A2BVn5dXywshVA4.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓₩㎡℃±×÷≤≥βαΔ「」『』〈〉《》“”‘’…",
-   "hangul": 2350,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
-  "G:Poor Story": {
-   "name": "서툰이야기",
-   "url": "https://fonts.gstatic.com/s/poorstory/v24/jizfREFUsnUct9P6cDfd4Ok.ttf",
-   "missing": "□■○●◦◎◆◇▶▷※–—→←↑↓㎡℃≤≥βαΔ「」『』〈〉《》",
-   "hangul": 11172,
+  "G:Yeon Sung": {
+   "name": "연성",
+   "url": "https://fonts.gstatic.com/s/yeonsung/v22/QldMNTpbohAGtsJvUn6xSQ.ttf",
+   "missing": "◦㎡βαΔ",
+   "hangul": 2436,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
@@ -350,14 +358,6 @@
    "url": "https://fonts.gstatic.com/s/stylish/v26/m8JSjfhPYriQkk7-fo0.ttf",
    "missing": "□■○●◦◎◆◇▶▷※ⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩ①②③④⑤⑥⑦⑧⑨⑩·–—→←↑↓㎡℃±≤≥βαΔ「」『』〈〉《》…",
    "hangul": 11172,
-   "outline": "TrueType",
-   "embeddable": "편집 가능"
-  },
-  "G:Yeon Sung": {
-   "name": "연성",
-   "url": "https://fonts.gstatic.com/s/yeonsung/v22/QldMNTpbohAGtsJvUn6xSQ.ttf",
-   "missing": "◦㎡βαΔ",
-   "hangul": 2436,
    "outline": "TrueType",
    "embeddable": "편집 가능"
   },
