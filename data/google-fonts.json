@@ -41,45 +41,12 @@
       "designers": [
         "Google"
       ],
-      "popularity": 37,
+      "popularity": 7,
       "dateAdded": "2018-02-05",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;200;300;400;500;600;700;800;900&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Noto+Sans+KR"
-    },
-    {
-      "family": "Nanum Gothic",
-      "name": "나눔고딕",
-      "tags": [
-        "neutral",
-        "formal"
-      ],
-      "use": [
-        "body"
-      ],
-      "category": "Sans Serif",
-      "style": "sans",
-      "weights": [
-        "Regular",
-        "Bold",
-        "ExtraBold"
-      ],
-      "weightValues": [
-        400,
-        700,
-        800
-      ],
-      "variable": false,
-      "designers": [
-        "Sandoll Communication"
-      ],
-      "popularity": 120,
-      "dateAdded": "2018-02-05",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Gothic"
     },
     {
       "family": "Noto Serif KR",
@@ -120,7 +87,7 @@
       "designers": [
         "Google"
       ],
-      "popularity": 197,
+      "popularity": 18,
       "dateAdded": "2018-08-22",
       "license": "OFL",
       "redistributable": true,
@@ -128,18 +95,17 @@
       "specimenUrl": "https://fonts.google.com/specimen/Noto+Serif+KR"
     },
     {
-      "family": "Nanum Myeongjo",
-      "name": "나눔명조",
+      "family": "Nanum Gothic",
+      "name": "나눔고딕",
       "tags": [
-        "traditional",
-        "academic",
-        "calm"
+        "neutral",
+        "formal"
       ],
       "use": [
         "body"
       ],
-      "category": "Serif",
-      "style": "serif",
+      "category": "Sans Serif",
+      "style": "sans",
       "weights": [
         "Regular",
         "Bold",
@@ -154,24 +120,27 @@
       "designers": [
         "Sandoll Communication"
       ],
-      "popularity": 198,
+      "popularity": 43,
       "dateAdded": "2018-02-05",
       "license": "OFL",
       "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Myeongjo"
+      "css": "https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Gothic"
     },
     {
-      "family": "Nanum Gothic Coding",
-      "name": "나눔고딕코딩",
+      "family": "Gowun Batang",
+      "name": "고운바탕",
       "tags": [
-        "tech"
+        "elegant",
+        "calm",
+        "traditional"
       ],
       "use": [
-        "code"
+        "title",
+        "body"
       ],
-      "category": "Handwriting",
-      "style": "handwriting",
+      "category": "Serif",
+      "style": "serif",
       "weights": [
         "Regular",
         "Bold"
@@ -182,14 +151,14 @@
       ],
       "variable": false,
       "designers": [
-        "Sandoll Communication"
+        "Yanghee Ryu"
       ],
-      "popularity": 208,
-      "dateAdded": "2018-02-05",
+      "popularity": 45,
+      "dateAdded": "2021-06-10",
       "license": "OFL",
       "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Gothic+Coding"
+      "css": "https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Gowun+Batang"
     },
     {
       "family": "Gothic A1",
@@ -231,40 +200,12 @@
       "designers": [
         "HanYang I&C Co"
       ],
-      "popularity": 240,
+      "popularity": 88,
       "dateAdded": "2018-02-24",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Gothic+A1:wght@100;200;300;400;500;600;700;800;900&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Gothic+A1"
-    },
-    {
-      "family": "Black Han Sans",
-      "name": "검은고딕",
-      "tags": [
-        "impact"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Sans Serif",
-      "style": "sans",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "Zess Type"
-      ],
-      "popularity": 316,
-      "dateAdded": "2018-02-23",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Black+Han+Sans:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Black+Han+Sans"
     },
     {
       "family": "Jua",
@@ -289,12 +230,76 @@
       "designers": [
         "Woowahan Brothers"
       ],
-      "popularity": 337,
+      "popularity": 138,
       "dateAdded": "2018-02-24",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Jua:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Jua"
+    },
+    {
+      "family": "Nanum Gothic Coding",
+      "name": "나눔고딕코딩",
+      "tags": [
+        "tech"
+      ],
+      "use": [
+        "code"
+      ],
+      "category": "Handwriting",
+      "style": "handwriting",
+      "weights": [
+        "Regular",
+        "Bold"
+      ],
+      "weightValues": [
+        400,
+        700
+      ],
+      "variable": false,
+      "designers": [
+        "Sandoll Communication"
+      ],
+      "popularity": 140,
+      "dateAdded": "2018-02-05",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Nanum+Gothic+Coding:wght@400;700&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Gothic+Coding"
+    },
+    {
+      "family": "Nanum Myeongjo",
+      "name": "나눔명조",
+      "tags": [
+        "traditional",
+        "academic",
+        "calm"
+      ],
+      "use": [
+        "body"
+      ],
+      "category": "Serif",
+      "style": "serif",
+      "weights": [
+        "Regular",
+        "Bold",
+        "ExtraBold"
+      ],
+      "weightValues": [
+        400,
+        700,
+        800
+      ],
+      "variable": false,
+      "designers": [
+        "Sandoll Communication"
+      ],
+      "popularity": 140,
+      "dateAdded": "2018-02-05",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Myeongjo"
     },
     {
       "family": "Nanum Pen Script",
@@ -319,12 +324,40 @@
       "designers": [
         "Sandoll Communication"
       ],
-      "popularity": 352,
+      "popularity": 206,
       "dateAdded": "2018-02-05",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Nanum+Pen+Script:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Nanum+Pen+Script"
+    },
+    {
+      "family": "Black Han Sans",
+      "name": "검은고딕",
+      "tags": [
+        "impact"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Sans Serif",
+      "style": "sans",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "Zess Type"
+      ],
+      "popularity": 221,
+      "dateAdded": "2018-02-23",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Black+Han+Sans:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Black+Han+Sans"
     },
     {
       "family": "IBM Plex Sans KR",
@@ -363,7 +396,7 @@
         "Mike Abbink",
         "Bold Monday"
       ],
-      "popularity": 425,
+      "popularity": 252,
       "dateAdded": "2021-06-18",
       "license": "OFL",
       "redistributable": true,
@@ -393,7 +426,7 @@
       "designers": [
         "Woowahan Brothers"
       ],
-      "popularity": 437,
+      "popularity": 253,
       "dateAdded": "2018-02-24",
       "license": "OFL",
       "redistributable": true,
@@ -401,71 +434,33 @@
       "specimenUrl": "https://fonts.google.com/specimen/Do+Hyeon"
     },
     {
-      "family": "Gowun Batang",
-      "name": "고운바탕",
+      "family": "Nanum Brush Script",
+      "name": "나눔손글씨 붓",
       "tags": [
-        "elegant",
-        "calm",
+        "handwritten",
         "traditional"
       ],
       "use": [
-        "title",
-        "body"
+        "accent"
       ],
-      "category": "Serif",
-      "style": "serif",
+      "category": "Handwriting",
+      "style": "handwriting",
       "weights": [
-        "Regular",
-        "Bold"
+        "Regular"
       ],
       "weightValues": [
-        400,
-        700
+        400
       ],
       "variable": false,
       "designers": [
-        "Yanghee Ryu"
+        "Sandoll Communication"
       ],
-      "popularity": 497,
-      "dateAdded": "2021-06-10",
+      "popularity": 281,
+      "dateAdded": "2018-02-05",
       "license": "OFL",
       "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Gowun+Batang"
-    },
-    {
-      "family": "Dongle",
-      "name": "동글",
-      "tags": [
-        "cute",
-        "playful",
-        "friendly"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Sans Serif",
-      "style": "sans",
-      "weights": [
-        "Light",
-        "Regular",
-        "Bold"
-      ],
-      "weightValues": [
-        300,
-        400,
-        700
-      ],
-      "variable": false,
-      "designers": [
-        "Yanghee Ryu"
-      ],
-      "popularity": 522,
-      "dateAdded": "2021-06-14",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Dongle:wght@300;400;700&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Dongle"
+      "css": "https://fonts.googleapis.com/css2?family=Nanum+Brush+Script:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Brush+Script"
     },
     {
       "family": "Gowun Dodum",
@@ -489,7 +484,7 @@
       "designers": [
         "Yanghee Ryu"
       ],
-      "popularity": 562,
+      "popularity": 303,
       "dateAdded": "2021-06-10",
       "license": "OFL",
       "redistributable": true,
@@ -524,12 +519,87 @@
       "designers": [
         "JIKJI SOFT"
       ],
-      "popularity": 642,
+      "popularity": 356,
       "dateAdded": "2018-02-28",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Gaegu:wght@300;400;700&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Gaegu"
+    },
+    {
+      "family": "Asta Sans",
+      "name": "아스타 산스",
+      "tags": [
+        "tech",
+        "neutral",
+        "friendly"
+      ],
+      "use": [
+        "title",
+        "body"
+      ],
+      "category": "Sans Serif",
+      "style": "sans",
+      "weights": [
+        "Light",
+        "Regular",
+        "Medium",
+        "SemiBold",
+        "Bold",
+        "ExtraBold"
+      ],
+      "weightValues": [
+        300,
+        400,
+        500,
+        600,
+        700,
+        800
+      ],
+      "variable": true,
+      "designers": [
+        "42dot"
+      ],
+      "popularity": 358,
+      "dateAdded": "2025-05-28",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Asta+Sans:wght@300;400;500;600;700;800&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Asta+Sans"
+    },
+    {
+      "family": "Dongle",
+      "name": "동글",
+      "tags": [
+        "cute",
+        "playful",
+        "friendly"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Sans Serif",
+      "style": "sans",
+      "weights": [
+        "Light",
+        "Regular",
+        "Bold"
+      ],
+      "weightValues": [
+        300,
+        400,
+        700
+      ],
+      "variable": false,
+      "designers": [
+        "Yanghee Ryu"
+      ],
+      "popularity": 362,
+      "dateAdded": "2021-06-14",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Dongle:wght@300;400;700&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Dongle"
     },
     {
       "family": "Sunflower",
@@ -557,7 +627,7 @@
       "designers": [
         "JIKJISOFT"
       ],
-      "popularity": 679,
+      "popularity": 372,
       "dateAdded": "2018-02-27",
       "license": "OFL",
       "redistributable": true,
@@ -604,41 +674,12 @@
       "designers": [
         "Hypertype"
       ],
-      "popularity": 683,
+      "popularity": 386,
       "dateAdded": "2021-05-13",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Hahmlet:wght@100;200;300;400;500;600;700;800;900&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Hahmlet"
-    },
-    {
-      "family": "Nanum Brush Script",
-      "name": "나눔손글씨 붓",
-      "tags": [
-        "handwritten",
-        "traditional"
-      ],
-      "use": [
-        "accent"
-      ],
-      "category": "Handwriting",
-      "style": "handwriting",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "Sandoll Communication"
-      ],
-      "popularity": 724,
-      "dateAdded": "2018-02-05",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Nanum+Brush+Script:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Nanum+Brush+Script"
     },
     {
       "family": "Bagel Fat One",
@@ -664,7 +705,7 @@
         "Kyungwon Kim",
         "JAMO"
       ],
-      "popularity": 743,
+      "popularity": 421,
       "dateAdded": "2023-06-05",
       "license": "OFL",
       "redistributable": true,
@@ -672,17 +713,17 @@
       "specimenUrl": "https://fonts.google.com/specimen/Bagel+Fat+One"
     },
     {
-      "family": "Hi Melody",
-      "name": "하이멜로디",
+      "family": "Dokdo",
+      "name": "독도",
       "tags": [
         "handwritten",
-        "cute"
+        "playful"
       ],
       "use": [
         "accent"
       ],
-      "category": "Handwriting",
-      "style": "handwriting",
+      "category": "Display",
+      "style": "display",
       "weights": [
         "Regular"
       ],
@@ -691,14 +732,14 @@
       ],
       "variable": false,
       "designers": [
-        "YoonDesign Inc"
+        "FONTRIX"
       ],
-      "popularity": 814,
+      "popularity": 480,
       "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Hi+Melody:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Hi+Melody"
+      "css": "https://fonts.googleapis.com/css2?family=Dokdo:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Dokdo"
     },
     {
       "family": "Song Myung",
@@ -722,7 +763,7 @@
       "designers": [
         "JIKJI"
       ],
-      "popularity": 822,
+      "popularity": 488,
       "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
@@ -751,7 +792,7 @@
       "designers": [
         "Yoon Design"
       ],
-      "popularity": 924,
+      "popularity": 563,
       "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
@@ -759,45 +800,62 @@
       "specimenUrl": "https://fonts.google.com/specimen/Poor+Story"
     },
     {
-      "family": "Asta Sans",
-      "name": "아스타 산스",
+      "family": "Hi Melody",
+      "name": "하이멜로디",
       "tags": [
-        "tech",
-        "neutral",
-        "friendly"
+        "handwritten",
+        "cute"
       ],
       "use": [
-        "title",
-        "body"
+        "accent"
       ],
-      "category": "Sans Serif",
-      "style": "sans",
+      "category": "Handwriting",
+      "style": "handwriting",
       "weights": [
-        "Light",
-        "Regular",
-        "Medium",
-        "SemiBold",
-        "Bold",
-        "ExtraBold"
+        "Regular"
       ],
       "weightValues": [
-        300,
-        400,
-        500,
-        600,
-        700,
-        800
+        400
       ],
-      "variable": true,
+      "variable": false,
       "designers": [
-        "42dot"
+        "YoonDesign Inc"
       ],
-      "popularity": 948,
-      "dateAdded": "2025-05-28",
+      "popularity": 579,
+      "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Asta+Sans:wght@300;400;500;600;700;800&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Asta+Sans"
+      "css": "https://fonts.googleapis.com/css2?family=Hi+Melody:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Hi+Melody"
+    },
+    {
+      "family": "Gugi",
+      "name": "구기",
+      "tags": [
+        "retro",
+        "playful"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Display",
+      "style": "display",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "TAE System & Typefaces Co."
+      ],
+      "popularity": 620,
+      "dateAdded": "2018-02-23",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Gugi:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Gugi"
     },
     {
       "family": "Gamja Flower",
@@ -821,12 +879,99 @@
       "designers": [
         "YoonDesign Inc"
       ],
-      "popularity": 1068,
+      "popularity": 656,
       "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Gamja+Flower:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Gamja+Flower"
+    },
+    {
+      "family": "Single Day",
+      "name": "싱글데이",
+      "tags": [
+        "cute",
+        "playful"
+      ],
+      "use": [
+        "accent"
+      ],
+      "category": "Display",
+      "style": "display",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "DXKorea Inc"
+      ],
+      "popularity": 703,
+      "dateAdded": "2018-02-22",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Single+Day:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Single+Day"
+    },
+    {
+      "family": "Yeon Sung",
+      "name": "연성",
+      "tags": [
+        "retro",
+        "friendly"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Display",
+      "style": "display",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "Woowahan brothers"
+      ],
+      "popularity": 742,
+      "dateAdded": "2018-02-23",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Yeon+Sung:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Yeon+Sung"
+    },
+    {
+      "family": "East Sea Dokdo",
+      "name": "동해독도",
+      "tags": [
+        "handwritten",
+        "impact"
+      ],
+      "use": [
+        "accent"
+      ],
+      "category": "Handwriting",
+      "style": "handwriting",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "YoonDesign Inc"
+      ],
+      "popularity": 750,
+      "dateAdded": "2018-03-12",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=East+Sea+Dokdo:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/East+Sea+Dokdo"
     },
     {
       "family": "Gasoek One",
@@ -851,128 +996,12 @@
         "Jiashuo Zhang",
         "JAMO"
       ],
-      "popularity": 1083,
+      "popularity": 805,
       "dateAdded": "2023-05-17",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Gasoek+One:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Gasoek+One"
-    },
-    {
-      "family": "Gugi",
-      "name": "구기",
-      "tags": [
-        "retro",
-        "playful"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Display",
-      "style": "display",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "TAE System & Typefaces Co."
-      ],
-      "popularity": 1121,
-      "dateAdded": "2018-02-23",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Gugi:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Gugi"
-    },
-    {
-      "family": "Dokdo",
-      "name": "독도",
-      "tags": [
-        "handwritten",
-        "playful"
-      ],
-      "use": [
-        "accent"
-      ],
-      "category": "Display",
-      "style": "display",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "FONTRIX"
-      ],
-      "popularity": 1147,
-      "dateAdded": "2018-02-23",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Dokdo:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Dokdo"
-    },
-    {
-      "family": "Single Day",
-      "name": "싱글데이",
-      "tags": [
-        "cute",
-        "playful"
-      ],
-      "use": [
-        "accent"
-      ],
-      "category": "Display",
-      "style": "display",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "DXKorea Inc"
-      ],
-      "popularity": 1177,
-      "dateAdded": "2018-02-22",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Single+Day:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Single+Day"
-    },
-    {
-      "family": "East Sea Dokdo",
-      "name": "동해독도",
-      "tags": [
-        "handwritten",
-        "impact"
-      ],
-      "use": [
-        "accent"
-      ],
-      "category": "Handwriting",
-      "style": "handwriting",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "YoonDesign Inc"
-      ],
-      "popularity": 1209,
-      "dateAdded": "2018-03-12",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=East+Sea+Dokdo:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/East+Sea+Dokdo"
     },
     {
       "family": "Cute Font",
@@ -996,70 +1025,12 @@
       "designers": [
         "TypoDesign Lab. Inc"
       ],
-      "popularity": 1286,
+      "popularity": 857,
       "dateAdded": "2018-02-23",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Cute+Font:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Cute+Font"
-    },
-    {
-      "family": "Yeon Sung",
-      "name": "연성",
-      "tags": [
-        "retro",
-        "friendly"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Display",
-      "style": "display",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "Woowahan brothers"
-      ],
-      "popularity": 1329,
-      "dateAdded": "2018-02-23",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Yeon+Sung:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Yeon+Sung"
-    },
-    {
-      "family": "Stylish",
-      "name": "스타일리시",
-      "tags": [
-        "elegant",
-        "retro"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Sans Serif",
-      "style": "sans",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "AsiaSoft Inc"
-      ],
-      "popularity": 1340,
-      "dateAdded": "2018-02-27",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Stylish:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Stylish"
     },
     {
       "family": "Orbit",
@@ -1084,7 +1055,7 @@
         "Sooun Cho",
         "JAMO"
       ],
-      "popularity": 1473,
+      "popularity": 873,
       "dateAdded": "2023-06-05",
       "license": "OFL",
       "redistributable": true,
@@ -1114,12 +1085,41 @@
         "Minha Hyung",
         "JAMO"
       ],
-      "popularity": 1565,
+      "popularity": 913,
       "dateAdded": "2023-06-05",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Diphylleia:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Diphylleia"
+    },
+    {
+      "family": "Stylish",
+      "name": "스타일리시",
+      "tags": [
+        "elegant",
+        "retro"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Sans Serif",
+      "style": "sans",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "AsiaSoft Inc"
+      ],
+      "popularity": 950,
+      "dateAdded": "2018-02-27",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Stylish:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Stylish"
     },
     {
       "family": "Kirang Haerang",
@@ -1143,41 +1143,12 @@
       "designers": [
         "Woowahan Brothers"
       ],
-      "popularity": 1680,
+      "popularity": 953,
       "dateAdded": "2018-02-24",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Kirang+Haerang:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Kirang+Haerang"
-    },
-    {
-      "family": "Black And White Picture",
-      "name": "흑백사진",
-      "tags": [
-        "retro",
-        "traditional"
-      ],
-      "use": [
-        "title"
-      ],
-      "category": "Display",
-      "style": "display",
-      "weights": [
-        "Regular"
-      ],
-      "weightValues": [
-        400
-      ],
-      "variable": false,
-      "designers": [
-        "AsiaSoft Inc."
-      ],
-      "popularity": 1702,
-      "dateAdded": "2018-02-27",
-      "license": "OFL",
-      "redistributable": true,
-      "css": "https://fonts.googleapis.com/css2?family=Black+And+White+Picture:wght@400&display=swap",
-      "specimenUrl": "https://fonts.google.com/specimen/Black+And+White+Picture"
     },
     {
       "family": "Grandiflora One",
@@ -1202,7 +1173,7 @@
         "Haesung Cho",
         "JAMO"
       ],
-      "popularity": 1794,
+      "popularity": 1030,
       "dateAdded": "2023-05-17",
       "license": "OFL",
       "redistributable": true,
@@ -1232,13 +1203,42 @@
         "Jiyeon Park",
         "JAMO"
       ],
-      "popularity": 1861,
+      "popularity": 1088,
       "dateAdded": "2023-06-05",
       "license": "OFL",
       "redistributable": true,
       "css": "https://fonts.googleapis.com/css2?family=Moirai+One:wght@400&display=swap",
       "specimenUrl": "https://fonts.google.com/specimen/Moirai+One"
+    },
+    {
+      "family": "Black And White Picture",
+      "name": "흑백사진",
+      "tags": [
+        "retro",
+        "traditional"
+      ],
+      "use": [
+        "title"
+      ],
+      "category": "Display",
+      "style": "display",
+      "weights": [
+        "Regular"
+      ],
+      "weightValues": [
+        400
+      ],
+      "variable": false,
+      "designers": [
+        "AsiaSoft Inc."
+      ],
+      "popularity": 1223,
+      "dateAdded": "2018-02-27",
+      "license": "OFL",
+      "redistributable": true,
+      "css": "https://fonts.googleapis.com/css2?family=Black+And+White+Picture:wght@400&display=swap",
+      "specimenUrl": "https://fonts.google.com/specimen/Black+And+White+Picture"
     }
   ],
-  "updatedAt": "2026-12-14T23:22:10+09:00"
+  "updatedAt": "2026-12-21T14:55:15+09:00"
 }
