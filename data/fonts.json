@@ -1944,7 +1944,12 @@
       "name": "K110 Alien Sans",
       "nameEn": "K110 Alien Sans",
       "sandollUrl": "https://www.sandollcloud.com/free-font/23552/K110-Alien-Sans",
-      "tags": [],
+      "tags": [
+        "OFL",
+        "상업용",
+        "임베딩",
+        "로고•CI"
+      ],
       "moods": [
         "기계적"
       ],
@@ -1956,7 +1961,44 @@
       "languages": "영어,한국어,기타",
       "spec": "한글 11,172자 / 라틴 478자 / 부호 2,228자 / 숫자 550자 / 추가 글리프 12,683자",
       "licenseText": "Alien Sans는 Noto 계열 오픈소스 서체를 바탕으로 여러 문화권의 문자와 기호를 조합한 파생 서체입니다. 원본 글리프의 저작권은 Adobe, Google 및 각 Noto 프로젝트 저작권자에게 있습니다.",
-      "ofl": false
+      "licenseSummary": [
+        {
+          "category": "인쇄출판",
+          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "웹사이트",
+          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "포장지",
+          "scope": "판매용 상품의 패키지",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "영상",
+          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "임베딩",
+          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "BI/CI",
+          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "OFL",
+          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
+          "allowed": "해당"
+        }
+      ],
+      "ofl": true
     },
     {
       "id": 23487,
@@ -2497,7 +2539,7 @@
       "sections": [
         "new"
       ],
-      "instant": true,
+      "instant": false,
       "isNew": false,
       "name": "둥글둥글체 김규리",
       "nameEn": "Round And Round",
@@ -2515,7 +2557,7 @@
       "languages": "영어,한국어",
       "maker": "김규리",
       "copyright": "스스로넷",
-      "spec": "Hangul 2,350 glyphs / Latin 94 glyphs",
+      "spec": "한글 2,350자 / 라틴 94자",
       "licenseText": "폰트파일의 수정/복제/재배포, 유료판매를 금지 합니다\n스스로넷에 대하여 부정적인 영향을 미칠수 있거나 반 사회적 제작물(음란물 등)에는 사용할 수 없습니다\n스스로넷은 서체 무료 배포를 통해 청소년들의 미디어제작활동에 즐거움과 소통을 실천하고 있습니다\n해당 모든 서체의 지적재산권은 [청소년디자인제작전문그룹]소속 청소년들과 스스로넷에 있습니다",
       "licenseSummary": [
         {
@@ -2563,7 +2605,7 @@
       "sections": [
         "new"
       ],
-      "instant": true,
+      "instant": false,
       "isNew": false,
       "name": "Ok단단체",
       "nameEn": "OkDanDan",
@@ -2631,7 +2673,7 @@
       "sections": [
         "new"
       ],
-      "instant": true,
+      "instant": false,
       "isNew": false,
       "name": "Ok Mallang",
       "nameEn": "Ok Mallang",
@@ -2827,6 +2869,138 @@
       ],
       "makerUrl": "https://fonts.cafe24.com/",
       "ofl": true
+    },
+    {
+      "id": 23772,
+      "slug": "Campdal-Touring",
+      "sections": [
+        "new"
+      ],
+      "instant": true,
+      "isNew": false,
+      "name": "캠달 투어링체",
+      "nameEn": "Campdal Touring",
+      "sandollUrl": "https://www.sandollcloud.com/free-font/23772/Campdal-Touring",
+      "tags": [
+        "임베딩",
+        "로고•CI"
+      ],
+      "moods": [],
+      "weights": "2종",
+      "year": "2026",
+      "category": "디스플레이",
+      "format": "TTF",
+      "fileName": "캠달 투어링체 / Campdal Touring",
+      "languages": "영어,한국어",
+      "maker": "캠달스튜디오",
+      "copyright": "송민석",
+      "spec": "한글 / 라틴",
+      "licenseText": "개인·기업 구분 없이 모든 상업적 작업물에 무료로 사용할 수 있습니다. 출처 표기는 의무가 아닌 권장 사항이며, 폰트 원본 파일의 수정·재판매·임의 재배포만 제한됩니다.\n본 작업물에는 캠달 스튜디오의 캠달 캠핑체 / 캠달 투어링체가 사용되었습니다. (https://campdalstudio.com/fonts/)",
+      "licenseSummary": [
+        {
+          "category": "인쇄출판",
+          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "웹사이트",
+          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "포장지",
+          "scope": "판매용 상품의 패키지",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "영상",
+          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "임베딩",
+          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "BI/CI",
+          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "OFL",
+          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
+          "allowed": "비해당"
+        }
+      ],
+      "makerUrl": "https://campdalstudio.com/fonts/#license",
+      "ofl": false
+    },
+    {
+      "id": 23773,
+      "slug": "Campdal-Camping",
+      "sections": [
+        "new"
+      ],
+      "instant": true,
+      "isNew": false,
+      "name": "캠달 캠핑체",
+      "nameEn": "Campdal Camping",
+      "sandollUrl": "https://www.sandollcloud.com/free-font/23773/Campdal-Camping",
+      "tags": [
+        "임베딩",
+        "로고•CI"
+      ],
+      "moods": [],
+      "weights": "2종",
+      "year": "2026",
+      "category": "손글씨",
+      "format": "TTF",
+      "fileName": "캠달 캠핑체 / Campdal Camping",
+      "languages": "영어,한국어",
+      "maker": "캠달스튜디오",
+      "copyright": "송민석",
+      "spec": "한글 / 라틴",
+      "licenseText": "개인·기업 구분 없이 모든 상업적 작업물에 무료로 사용할 수 있습니다. 출처 표기는 의무가 아닌 권장 사항이며, 폰트 원본 파일의 수정·재판매·임의 재배포만 제한됩니다.\n본 작업물에는 캠달 스튜디오의 캠달 캠핑체 / 캠달 투어링체가 사용되었습니다. (https://campdalstudio.com/fonts/)",
+      "licenseSummary": [
+        {
+          "category": "인쇄출판",
+          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "웹사이트",
+          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "포장지",
+          "scope": "판매용 상품의 패키지",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "영상",
+          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "임베딩",
+          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "BI/CI",
+          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
+          "allowed": "사용 가능"
+        },
+        {
+          "category": "OFL",
+          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
+          "allowed": "비해당"
+        }
+      ],
+      "makerUrl": "https://campdalstudio.com/fonts/#license",
+      "ofl": false
     },
     {
       "id": 22997,
@@ -3124,136 +3298,6 @@
       "category": "손글씨",
       "format": "OTF / TTF",
       "fileName": "SD 유니세프 해맑음체 / SD UNICEF Sunny",
-      "languages": "영어,한국어",
-      "maker": "Sandoll Inc.",
-      "copyright": "유니세프 한국위원회",
-      "licenseText": "Copyright (c) 2025 Korean Committee for UNICEF & Sandoll Inc. All rights reserved.\n- SD 유니세프 도담체의 지식재산권은 유니세프 한국위원회와 산돌에 함께 있습니다.\n- SD 유니세프 도담체는 개인과 단체, 기업 등 누구나 무료로 다운로드 하여 자유롭게 사용하실 수 있습니다.\n- SD 유니세프 도담체는 수정 및 변경(OTF/TTF 등 디지털 포맷 변경 포함), 개작 또는 이름 변경을 금지합니다. 또한 재배포, 재판매, 유료 양도 등 어떠한 형태의 유상 거래도 허용되지 않습니다.\n- SD 유니세프 도담체는 유니세프 한국위원회 또는 산돌의 이미지를 훼손할 수 있는 불법 사이트나 허위·과장 광고, 기타 공서양속에 반하는 제작물에 사용될 수 없습니다.\n- SD 유니세프 도담체를 사용한 인쇄물, 온/오프라인 광고물 등의 이미지는 자료 수집 및 연구 목적, 프로모션을 위해 활용될 수 있습니다. 이러한 활용을 원하지 않으시는 경우 언제든지 유니세프 또는 산돌에 알려주시면 됩니다.\n- SD 유니세프 해맑음체와 SD 유니세프 꾸러기체도 위와 동일한 규정이 적용됩니다.",
-      "licenseSummary": [
-        {
-          "category": "인쇄출판",
-          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "웹사이트",
-          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "포장지",
-          "scope": "판매용 상품의 패키지",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "영상",
-          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "임베딩",
-          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "BI/CI",
-          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "OFL",
-          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
-          "allowed": "비해당"
-        }
-      ],
-      "makerUrl": "https://www.unicef.or.kr/what-we-do/news/230157",
-      "ofl": false
-    },
-    {
-      "id": 22702,
-      "slug": "SD-UNICEF-Hearty",
-      "sections": [
-        "new"
-      ],
-      "instant": true,
-      "isNew": false,
-      "name": "SD 유니세프 도담체",
-      "nameEn": "SD UNICEF Hearty",
-      "sandollUrl": "https://www.sandollcloud.com/free-font/22702/SD-UNICEF-Hearty",
-      "tags": [
-        "임베딩",
-        "로고•CI"
-      ],
-      "moods": [],
-      "weights": "1종",
-      "year": "2025",
-      "category": "손글씨",
-      "format": "OTF / TTF",
-      "fileName": "SD 유니세프 도담체 / SD UNICEF Hearty",
-      "languages": "영어,한국어",
-      "maker": "Sandoll Inc.",
-      "copyright": "유니세프 한국위원회",
-      "licenseText": "Copyright (c) 2025 Korean Committee for UNICEF & Sandoll Inc. All rights reserved.\n- SD 유니세프 도담체의 지식재산권은 유니세프 한국위원회와 산돌에 함께 있습니다.\n- SD 유니세프 도담체는 개인과 단체, 기업 등 누구나 무료로 다운로드 하여 자유롭게 사용하실 수 있습니다.\n- SD 유니세프 도담체는 수정 및 변경(OTF/TTF 등 디지털 포맷 변경 포함), 개작 또는 이름 변경을 금지합니다. 또한 재배포, 재판매, 유료 양도 등 어떠한 형태의 유상 거래도 허용되지 않습니다.\n- SD 유니세프 도담체는 유니세프 한국위원회 또는 산돌의 이미지를 훼손할 수 있는 불법 사이트나 허위·과장 광고, 기타 공서양속에 반하는 제작물에 사용될 수 없습니다.\n- SD 유니세프 도담체를 사용한 인쇄물, 온/오프라인 광고물 등의 이미지는 자료 수집 및 연구 목적, 프로모션을 위해 활용될 수 있습니다. 이러한 활용을 원하지 않으시는 경우 언제든지 유니세프 또는 산돌에 알려주시면 됩니다.\n- SD 유니세프 해맑음체와 SD 유니세프 꾸러기체도 위와 동일한 규정이 적용됩니다.",
-      "licenseSummary": [
-        {
-          "category": "인쇄출판",
-          "scope": "브로슈어, 포스터, 책, 잡지 및 출판용 인쇄물 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "웹사이트",
-          "scope": "웹페이지, 광고배너, 메일, E-브로슈어 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "포장지",
-          "scope": "판매용 상품의 패키지",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "영상",
-          "scope": "영상물 자막, 영화 오프닝/엔딩 크레딧, UCC 등",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "임베딩",
-          "scope": "웹사이트 및 프로그램 서버 내 폰트 탑재, E-book 제작",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "BI/CI",
-          "scope": "회사명, 브랜드명, 상품명, 로고, 마크, 슬로건, 캐치프레이즈",
-          "allowed": "사용 가능"
-        },
-        {
-          "category": "OFL",
-          "scope": "폰트 파일의 수정/복제/배포 가능.단, 폰트 파일의 유료 판매 금지",
-          "allowed": "비해당"
-        }
-      ],
-      "makerUrl": "https://www.unicef.or.kr/what-we-do/news/230157",
-      "ofl": false
-    },
-    {
-      "id": 22704,
-      "slug": "SD-UNICEF-Bubbly",
-      "sections": [
-        "new"
-      ],
-      "instant": true,
-      "isNew": false,
-      "name": "SD 유니세프 꾸러기체",
-      "nameEn": "SD UNICEF Bubbly",
-      "sandollUrl": "https://www.sandollcloud.com/free-font/22704/SD-UNICEF-Bubbly",
-      "tags": [
-        "임베딩",
-        "로고•CI"
-      ],
-      "moods": [],
-      "weights": "1종",
-      "year": "2025",
-      "category": "손글씨",
-      "format": "OTF / TTF",
-      "fileName": "SD 유니세프 꾸러기체 / SD UNICEF Bubbly",
       "languages": "영어,한국어",
       "maker": "Sandoll Inc.",
       "copyright": "유니세프 한국위원회",
@@ -4306,5 +4350,5 @@
       "ofl": true
     }
   ],
-  "updatedAt": "2026-12-14T23:22:02+09:00"
+  "updatedAt": "2026-12-28T15:51:05+09:00"
 }
